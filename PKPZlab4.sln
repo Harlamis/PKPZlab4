@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PKPZlab4", "PKPZlab4.csproj", "{697E0B05-33C0-4826-86F3-D3C21C024E38}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Python", "..\Python\Python.pyproj", "{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{697E0B05-33C0-4826-86F3-D3C21C024E38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{697E0B05-33C0-4826-86F3-D3C21C024E38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{697E0B05-33C0-4826-86F3-D3C21C024E38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{697E0B05-33C0-4826-86F3-D3C21C024E38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8718BE72-6402-4636-B4C4-379560D11373}
+	EndGlobalSection
+EndGlobal
