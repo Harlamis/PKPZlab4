@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PKPZlab4", "PKPZlab4.csproj
 EndProject
 Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Python", "..\Python\Python.pyproj", "{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}"
 EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Task3", "Task3\Task3.pyproj", "{1429809B-0ABD-4490-9792-39CB4CB11AEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,6 +21,8 @@ Global
 		{697E0B05-33C0-4826-86F3-D3C21C024E38}.Release|Any CPU.Build.0 = Release|Any CPU
 		{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{1F54CD1B-3980-4D05-9EC1-B66F0BDF782F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1429809B-0ABD-4490-9792-39CB4CB11AEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1429809B-0ABD-4490-9792-39CB4CB11AEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
